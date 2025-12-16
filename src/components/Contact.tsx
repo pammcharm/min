@@ -69,7 +69,7 @@ const Contact = () => {
 
               <div className="space-y-4">
                 <motion.a
-                  href="mailto:ngitimanamaurice8@gmail.com"
+                  href="mailto:ngirimanamaurice8@gmail.com"
                   className="flex items-center gap-4 p-4 glass-card hover:neon-glow transition-all duration-300 group"
                   whileHover={{ x: 5 }}
                 >
@@ -78,7 +78,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground">Email</p>
-                    <p className="font-medium">ngitimanamaurice8@gmail.com</p>
+                    <p className="font-medium">ngirimanamaurice8@gmail.com</p>
                   </div>
                 </motion.a>
 
